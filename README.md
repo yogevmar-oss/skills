@@ -34,3 +34,7 @@ Ask in plain words, for example:
 **What it won't cover:** vendors that rarely sell to the public sector, such as ad-tech and marketing tools, barely appear in public records. For those it says so up front and leans on Vendr.
 
 Every price in its report is labelled as a list price, a price actually paid, a contract total, an academic price or a Vendr median, with the date and a link to the source document.
+
+## License
+
+[MIT](LICENSE)
